@@ -1,0 +1,32 @@
+{
+  "weatherman.weather.clear": "Clear",
+  "weatherman.weather.rain": "Raining",
+  "weatherman.weather.snow": "Snowing",
+  "weatherman.weather.thunderstorm": "Thunderstorm",
+  "weatherman.weather.thundersnow": "Thundersnow",
+  "weatherman.weather.blowing_sand": "Blowing Sand",
+  "weatherman.weather.sandstorm": "Sandstorm",
+  "weatherman.weather.none": "No Weather",
+
+  "weatherman.countdown.time": "Changes in %s",
+  "weatherman.countdown.paused": "Weather cycle paused",
+  "weatherman.countdown.unknown": "Next change: ?",
+  "weatherman.countdown.none": "Skies never change here",
+
+  "weatherman.screen.title": "Weatherman Widget",
+  "weatherman.screen.hint": "Drag the widget; it docks to the nearest edge or corner",
+  "weatherman.screen.visible": "Visible: %s",
+  "weatherman.screen.background": "Background: %s",
+  "weatherman.screen.reset": "Reset Position",
+
+  "key.category.weatherman.main": "Weatherman",
+  "key.weatherman.toggle": "Show/Hide Weather Widget",
+  "key.weatherman.position": "Move Weather Widget",
+
+  "weatherman.configuration.title": "Weatherman",
+  "weatherman.configuration.visible": "Visible",
+  "weatherman.configuration.anchor": "Docked Position",
+  "weatherman.configuration.offsetX": "Offset X",
+  "weatherman.configuration.offsetY": "Offset Y",
+  "weatherman.configuration.background": "Background Panel"
+}

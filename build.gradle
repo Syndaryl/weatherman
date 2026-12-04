@@ -57,6 +57,9 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
 sourceSets.main.resources.srcDir generateModMetadata
 neoForge.ideSyncTask generateModMetadata
 
+// SVG icon masters live beside the PNGs but don't belong in the jar.
+tasks.named('processResources') { exclude '**/*.svg' }
+
 // Pass console input through so server commands like `stop` work.
 tasks.named('runServer') { standardInput = System.in }
 

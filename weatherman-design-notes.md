@@ -11,6 +11,3 @@
 - Paused = none of the three timers moved since the last sample (covers the weather-cycle game rule without touching the 26.1 game-rule API).
 - Client weather: rain level >0.2, thunder level >0.9, then the biome's `getPrecipitationAt(pos, seaLevel)` picks Rain/Snow/Sand. Dimensions where `Level#canHaveWeather()` is false (no sky light, has a ceiling, or the End) show "No Weather".
 - Widget docks to 8 anchors (`HudAnchor`) with inward offsets; drag screen snaps within 12px.
-
-## Unverified
-Written without a compile (no network to NeoForge maven). Highest-risk vanilla calls: `Level#getRainLevel/getThunderLevel`, `Biome#getPrecipitationAt(BlockPos,int)`, `KeyMapping.Category` record constructor, `ModConfigSpec#save()`.

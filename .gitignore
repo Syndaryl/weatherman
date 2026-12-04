@@ -8,3 +8,4 @@ out/
 .vscode/
 bin/
 repo/
+.modrinth/
